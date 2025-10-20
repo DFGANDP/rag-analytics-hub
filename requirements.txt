@@ -1,0 +1,39 @@
+# classic
+pandas 
+numpy 
+
+# Podstawowe biblioteki do RAG i agentów
+langchain
+langgraph
+
+# Wydajny retriever i dokumenty
+langchain-community
+langchain-core
+langchain-openai
+
+# postgres
+psycopg[binary,pool]
+
+# notebook
+jupyterlab
+ipywidgets
+
+# LangSmith free
+arize-phoenix
+arize-phoenix-otel
+openinference-instrumentation-langchain
+
+# FAISS databse mvp dla przechowywania emebddings
+#faiss-gpu # NIE DZIALA 
+faiss-cpu
+
+
+# ZAMIAST FAISS CHROMA DB LEPSZE langchain rekomenduje https://python.langchain.com/docs/integrations/vectorstores/
+chromadb
+
+
+# PDF processing
+PyMuPDF
+pdfplumber
+pypdf
+langchain-unstructured
